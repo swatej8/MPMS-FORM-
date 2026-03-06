@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="mr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>मालमत्ता सर्वेक्षण फॉर्म | Property Survey Form</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Poppins for Marathi and English support -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="gov-header">
+                <div class="gov-logo">
+                    <i data-lucide="landmark"></i>
+                </div>
+                <div class="header-text">
+                    <h1>नगरपालिका मालमत्ता सर्वेक्षण</h1>
+                    <p>Municipal Property Survey - Data Entry Portal</p>
+                </div>
+            </div>
+            <div class="divider"></div>
+        </header>
+
+        <main>
+            <form id="survey-form">
+                <!-- Section 1: Property Identification -->
+                <div class="form-section">
+                    <h3><i data-lucide="info"></i> मालमत्ता ओळख / Property Identification</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="wardNo">Ward No. (प्रभाग क्र.) <span class="required">*</span></label>
+                            <input type="text" id="wardNo" name="wardNo" placeholder="Enter Ward No." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="propertyNo">मालमत्ता क्रमांक (Property No.) <span
+                                    class="required">*</span></label>
+                            <input type="text" id="propertyNo" name="propertyNo"
+                                placeholder="मालमत्ता क्र. प्रविष्ट करा" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="sectionNo">भाग क्रमांक (Section/Part No.)</label>
+                            <input type="text" id="sectionNo" name="sectionNo" placeholder="भाग क्र.">
+                        </div>
+                        <div class="form-group">
+                            <label for="citySurveyNo">सिटी सर्वे no. (City Survey No.)</label>
+                            <input type="text" id="citySurveyNo" name="citySurveyNo" placeholder="उदा. 123/A">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nuzulSheetNo">नुझुल SHEET NO.</label>
+                            <input type="text" id="nuzulSheetNo" name="nuzulSheetNo" placeholder="Sheet No.">
+                        </div>
+                        <div class="form-group">
+                            <label for="plotNo">PLOT NO.</label>
+                            <input type="text" id="plotNo" name="plotNo" placeholder="Plot No.">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 2: Property Tax Details -->
+                <div class="form-section">
+                    <h3><i data-lucide="receipt"></i> कर तपशील / Property Tax Details</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="pTaxWardNo">P.TAX WARD NO.</label>
+                            <input type="text" id="pTaxWardNo" name="pTaxWardNo" placeholder="P.Tax Ward">
+                        </div>
+                        <div class="form-group">
+                            <label for="pTaxPropertyNo">P.TAX MALMATTA NO.</label>
+                            <input type="text" id="pTaxPropertyNo" name="pTaxPropertyNo"
+                                placeholder="P.Tax Property No.">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pTaxSectionNo">P.TAX भाग क्रमांक (P.Tax Section No.)</label>
+                        <input type="text" id="pTaxSectionNo" name="pTaxSectionNo" placeholder="P.Tax Section">
+                    </div>
+                </div>
+
+                <!-- Section 1: Property Details -->
+                <div class="form-section">
+                    <h3><i data-lucide="home"></i> मालमत्ता तपशील / Property Details</h3>
+
+                    <div class="form-group">
+                        <label for="propertyName">मालमत्तेचे नाव (Property Name)</label>
+                        <input type="text" id="propertyName" name="propertyName" placeholder="उदा. शांती निवास">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">पत्ता (Address) <span class="required">*</span></label>
+                        <textarea id="address" name="address" rows="3" placeholder="पूर्ण पत्ता प्रविष्ट करा..."
+                            required></textarea>
+                    </div>
+                </div>
+
+                <!-- Section 4: Surveyor Details -->
+                <div class="form-section">
+                    <h3><i data-lucide="user-check"></i> सर्वेक्षक तपशील / Surveyor Details</h3>
+
+                    <div class="form-group">
+                        <label for="surveyorName">Surveyor Name <span class="required">*</span></label>
+                        <input type="text" id="surveyorName" name="surveyorName" placeholder="Surveyor's Full Name"
+                            required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="surveyorMobile">Surveyor Mobile <span class="required">*</span></label>
+                            <input type="tel" id="surveyorMobile" name="surveyorMobile" pattern="[0-9]{10}"
+                                placeholder="10-digit mobile" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="surveyDate">Survey Date <span class="required">*</span></label>
+                            <input type="date" id="surveyDate" name="surveyDate" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <button type="reset" class="btn-secondary">
+                        <i data-lucide="rotate-ccw"></i> Reset
+                    </button>
+                    <button type="submit" id="submit-btn" class="btn-primary">
+                        <i data-lucide="send"></i> Submit Format
+                    </button>
+                </div>
+            </form>
+
+            <div id="status-container" class="hidden">
+                <div id="status-message"></div>
+                <button id="new-entry-btn" class="btn-primary">Add New Entry</button>
+            </div>
+
+            <div id="loader" class="hidden">
+                <div class="spinner"></div>
+                <p>सबमिट होत आहे... कृपया प्रतीक्षा करा / Submitting... Please wait</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 MPMS - Official Property Survey Portal created by swatej </p>
+            <p>&copy; STHAPATYA COUNSALTANT PVT. LTD. All rights reserved. </p>
+
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+        // Set default date to today
+        document.getElementById('surveyDate').valueAsDate = new Date();
+    </script>
+</body>
+
+</html>
